@@ -7,7 +7,7 @@ OUT = ROOT / "_site"
 BASE = "https://wooahair.wooahouse.com"
 SITE = "우아미용실"
 ICON = "💇"
-NAVER_TOKEN = ""  # 네이버 서치어드바이저 소유확인 메타 태그 값
+NAVER_TOKEN = "8306a672dc4fa4069c7de1d80c44e98c5bf85f7b"  # 네이버 서치어드바이저 소유확인 메타 태그 값
 esc = html.escape
 
 NAV = [("미용실 찾기", "/"), ("지역별", "/region/"), ("종류별", "/type/"), ("최근 인허가", "/new/"), ("이용 안내", "/guide/")]
